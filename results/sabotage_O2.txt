@@ -1,0 +1,9 @@
+PWP68 PAIRED SABOTAGE SUITE (shared baseline positive control, MXCSR checked on every run)
+  Test 1 (lambda=0.50 > lambda_2)   : CTRL=CERT_OK SAB=CERT_ERR_RICCATI_INIT zeros_on_6.8=3 g_pwp_bad=0 (PASS)
+  Test 2 (Riccati C=14 diff margin) : CTRL=CERT_OK SAB=CERT_ERR_RICCATI_DIFF g_pwp_bad=0 (PASS)
+  Test 3 (b(6)=1.833 > w(6)=1.7504) : CTRL=CERT_OK SAB=CERT_ERR_RICCATI_INIT g_pwp_bad=0 (PASS)
+  Test 4 (Krawczyk box off root)    : CTRL=CERT_OK SAB=CERT_ERR_KRAWCZYK g_pwp_bad=0 (PASS)
+  Test 5 (Tail bound 2/Y^2>=1 at Y=1): CTRL=CERT_OK SAB=CERT_ERR_TAIL_CONTRACTION g_pwp_bad=0 (PASS)
+  Test 6 (lambda=0.487 sufficient)  : CTRL=CERT_OK SAB=CERT_ERR_RICCATI_INIT g_pwp_bad=0 (PASS)
+SABOTAGE SUMMARY: 6/6 PAIRED TESTS PASSED
+ALL PWP68 SABOTAGE CHECKS PASSED

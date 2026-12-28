@@ -1,0 +1,6 @@
+name = "harmonic_shrinker_gap"
+version = "0.1.0"
+defaultTargets = ["HarmonicShrinkerGap"]
+
+[[lean_lib]]
+name = "HarmonicShrinkerGap"

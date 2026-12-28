@@ -1,0 +1,3 @@
+FMA=0 hwsqrt=0 x87=0 libm=0 (code/cert_O0, code/cert_O2)
+-O0 == -O2 == UBSan+ASan byte-identical (--cert), SHA-256: d10d60eec7796324821ec301972b261063c32fa438af6377ca5ccaf0f2893ca4
+-O0 == -O2 == UBSan+ASan byte-identical (--sabotage, 6/6 tests), SHA-256: c442f7d573a92c2669c08bf4ae62d19118177f4b7e41acc51ef386ef52391b50

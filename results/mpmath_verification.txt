@@ -1,0 +1,19 @@
+PWP68 40-DIGIT MPMATH CROSS-CHECK
+  f_1 matching residual at Y_m=6.0: |df|=1.882e-29, |df'|=4.305e-29
+  lambda_2 Wronskian at Y_m=6.0   : |W|=8.858e-29 (lambda_2=0.486252294063604103163110089185)
+  a_1                = 29.27644268558161750682    in C99_hex_iv: True
+  c_inf              = 1.38627705705699383589     in C99_hex_iv: True
+  f_1(6.0)           = 1.395815882218455753543    in C99_hex_iv: True
+  f_1'(6.0)          = -0.003035128133618743766338 in C99_hex_iv: True
+  f(6)-(c+s2c/36)    = -0.0004811434225618169593697 in C99_hex_iv: True
+  fp(6)+2*s2c/216    = 0.0003048613943891677711619 in C99_hex_iv: True
+  y_eq1 (f=pi/2)     = 0.08930504646152079423668  in C99_hex_iv: True
+  y_stat (f'=0)      = 0.2262809464665508639245   in C99_hex_iv: True
+  y_eq2 (f=pi/2)     = 0.9420763310227104962915   in C99_hex_iv: True
+  y_1 (1st u zero)   = 0.2247517710825487567387   in C99_hex_iv: True
+  y_2 (2nd u zero)   = 1.783064278608907418772    in C99_hex_iv: True
+  u(6.0)             = 0.09087505320223390582026  in C99_hex_iv: True
+  u'(6.0)            = 0.1590678031528749268408   in C99_hex_iv: True
+  w(6.0)=u'(6)/u(6)  = 1.750401210757857310265    in C99_hex_iv: True
+  w(6.0)-b(6.0)      = 0.08373454409119064359786  in C99_hex_iv: True
+ALL 15/15 MPMATH MEMBERSHIP CHECKS PASSED in 202.12s

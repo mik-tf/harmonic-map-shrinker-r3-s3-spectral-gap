@@ -1,0 +1,46 @@
+'HarmonicShrinkerGap.OrderedRing.add_zero' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.neg_add' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.mul_one' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.right_distrib' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.mul_zero' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.zero_mul' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.mul_neg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.neg_mul' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.neg_neg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.neg_add_eq' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.sub_self' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_le_add_right' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_lt_add_right' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_le_add' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_nonneg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_pos' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.add_pos_of_nonneg_of_pos' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.lt_trans' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.sub_nonneg_of_le' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.sub_pos_of_lt' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.le_of_sub_nonneg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.lt_of_sub_pos' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.neg_nonneg_of_nonpos' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.sq_nonneg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.ofNat_pos' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.ofNat_nonneg' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.lt_not_ge' does not depend on any axioms
+'HarmonicShrinkerGap.OrderedRing.lt_antisymm_false' does not depend on any axioms
+'HarmonicShrinkerGap.ofNat_add' depends on axioms: [propext]
+'HarmonicShrinkerGap.ofNat_mul' depends on axioms: [propext]
+'HarmonicShrinkerGap.ofNat_eq_add' depends on axioms: [propext]
+'HarmonicShrinkerGap.ofNat_eq_mul' depends on axioms: [propext]
+'HarmonicShrinkerGap.riccati_diff_margin_identity' depends on axioms: [propext]
+'HarmonicShrinkerGap.riccati_diff_margin_pos' depends on axioms: [propext]
+'HarmonicShrinkerGap.riccati_diff_with_cosine_pos' depends on axioms: [propext]
+'HarmonicShrinkerGap.barrier_ge_five_thirds_identity' depends on axioms: [propext]
+'HarmonicShrinkerGap.barrier_ge_five_thirds' depends on axioms: [propext]
+'HarmonicShrinkerGap.riccati_first_exit_impossibility' does not depend on any axioms
+'HarmonicShrinkerGap.banach_uniqueness' does not depend on any axioms
+'HarmonicShrinkerGap.banach_residual_bound' depends on axioms: [propext]
+'HarmonicShrinkerGap.infinity_chart_rational_bounds' does not depend on any axioms
+'HarmonicShrinkerGap.spec_correction_pi_half_trivial' does not depend on any axioms
+'HarmonicShrinkerGap.origin_majorant_rational_checks' does not depend on any axioms
+'HarmonicShrinkerGap.certified_rational_enclosures' does not depend on any axioms
+'HarmonicShrinkerGap.spectral_gap_from_sturm_and_nonL2' does not depend on any axioms
+'HarmonicShrinkerGap.pwp68_spectral_gap_assembly' does not depend on any axioms

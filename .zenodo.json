@@ -1,0 +1,34 @@
+{
+  "title": "Certified Local Identification and Spectral Gap Above 0.4 for the First Excited Corotational Harmonic-Map Shrinker into the 3-Sphere",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/harmonic-map-shrinker-r3-s3-spectral-gap",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We give a computer-assisted proof of explicit local existence, uniqueness, profile topology, and a strict third-eigenvalue spectral gap lambda_2 &gt; 2/5 = 0.4 for the linearized self-adjoint operator A around the first excited corotational harmonic-map heat-flow self-similar shrinker f_1 from R^3 to S^3. Combining a degree-52 origin Taylor majorant chart on [0, 0.002], 362 steps of degree-18 Lohner-QR interval integration on [0.002, 6], a Banach contraction infinity chart on [6, infinity) with Lip_inf &lt;= 1/18, and 2D interval Krawczyk certification at Y_m = 6, we enclose a_1 in [29.276442685536935, 29.276442685626229] and c_inf in [1.3862770570048697, 1.3862770571091156] and certify exactly two equator crossings and one stationary point. For (A - 0.4)u = 0, we certify positivity on (0, 0.002], two simple interior zeros on (0, 6], and a Riccati tail barrier b(y) = y/2 - 8/y on [6, infinity) with minimum differential margin 22/45 &gt; 0, proving u &gt; 0 on [6, infinity) and u notin L^2(rho), hence lambda_2 &gt; 0.4. Verified by a zero-libm strict-C99 MXCSR certifier (0 FMA/hwsqrt/x87, -O0 == -O2 == UBSan+ASan parity, 6/6 sabotage rejections), 40-digit mpmath cross-checks (15/15), and a zero-sorry Lean 4.36.0 formalization (46/46 theorems).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "harmonic map heat flow",
+    "self-similar shrinker",
+    "corotational equivariance",
+    "spectral gap",
+    "Morse index",
+    "Sturm oscillation",
+    "Riccati barrier",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

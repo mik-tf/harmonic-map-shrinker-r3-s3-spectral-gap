@@ -1,0 +1,10 @@
+code/cert_O0
+code/cert_O2
+code/cert_ub
+code/cert_O2_replay
+code/__pycache__/
+figures/__pycache__/
+lean/.lake/
+*.aux
+*.log
+*.out

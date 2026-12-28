@@ -1,0 +1,2 @@
+OUTWARD DECIMAL CONTAINMENT PASS: 112 decimal intervals verified (results=60, paper.md=33, THEOREM.md=12, README=3, release/README=3, boundary_scan=1; Table 2=19 hex rows; 0 inward endpoints)
+OUTWARD DECIMAL SELF-TEST PASS (3/3 regression tests): caught inward scientific mutation (2.927644268558162e1 -> INWARD LOWER ENDPOINT in README.md:12:a_1: dec_lo=2.927644268558162e1 > hex_lo=0x1.d46c4f2a5997cp+4 (29.27644268553693507)), unparseable interval, and duplicate-a_1/missing-b(6.0)=5/3 across 3 certs

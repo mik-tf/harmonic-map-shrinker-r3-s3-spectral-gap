@@ -1,0 +1,3 @@
+code/cert_O0: FMA=0 hwsqrt=0 x87=0 libm=0
+code/cert_O2: FMA=0 hwsqrt=0 x87=0 libm=0
+code/cert_ub: FMA=0 hwsqrt=0 x87=0 libm=1

@@ -1,0 +1,4 @@
+Lean toolchain: leanprover/lean4:v4.36.0
+lake build: PASS
+leanchecker HarmonicShrinkerGap: EXIT 0
+AxiomsCheck.lean: 46 declarations checked, 0 sorryAx, 0 custom axioms
