@@ -27,7 +27,7 @@ header_title: "How an excited geometric blowup clears zero modes"
 
 **MSC 2020.** 35K58 (primary); 35B40, 35P15, 58E20, 65G40 (secondary).
 
-*Version 1.0, 2026-12-28. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25729836](https://doi.org/10.5281/zenodo.25729836). This text is licensed under CC BY 4.0.*
 
 # Wrapping a sphere until a singularity forms {#sec.wrapping}
 

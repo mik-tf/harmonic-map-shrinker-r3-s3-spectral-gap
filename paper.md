@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35K58 (primary); 35B40, 35P15, 58E20, 65G40 (secondary).
 
-*Version 1.0, 2026-12-28. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25729836](https://doi.org/10.5281/zenodo.25729836). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -512,7 +512,7 @@ Two boundaries delimit the theorem. First, local uniqueness of $(a_1, c_\infty)$
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/harmonic-map-shrinker-r3-s3-spectral-gap; the archived DOI is added in version 1.0.1. Running `./verify.sh` (or `make verify`) compiles `-O0`, `-O2`, and UBSan+ASan binaries under `-Werror`, audits zero FMA/hwsqrt/x87/`libm`, verifies 3-way byte-identical parity on `--cert` and `--sabotage` (`6/6`), runs the $40$-digit `mpmath` cross-check (`15/15`) and outward-decimal containment verification (`code/check_outward_decimals.py`), checks Lean 4.36.0 (`lake build`, `leanchecker`, and `46/46` declarations in `AxiomsCheck.lean`), and verifies `results/SHA256SUMS`.
+The code and data are archived at https://github.com/mik-tf/harmonic-map-shrinker-r3-s3-spectral-gap (DOI: 10.5281/zenodo.25729836). Running `./verify.sh` (or `make verify`) compiles `-O0`, `-O2`, and UBSan+ASan binaries under `-Werror`, audits zero FMA/hwsqrt/x87/`libm`, verifies 3-way byte-identical parity on `--cert` and `--sabotage` (`6/6`), runs the $40$-digit `mpmath` cross-check (`15/15`) and outward-decimal containment verification (`code/check_outward_decimals.py`), checks Lean 4.36.0 (`lake build`, `leanchecker`, and `46/46` declarations in `AxiomsCheck.lean`), and verifies `results/SHA256SUMS`.
 
 # Use of AI {#sec.ai .unnumbered}
 

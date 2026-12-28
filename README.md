@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-28. (DOI to be added)
+Version 1.0.1, 2026-12-28. (DOI: [10.5281/zenodo.25729836](https://doi.org/10.5281/zenodo.25729836))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729836.svg)](https://doi.org/10.5281/zenodo.25729836)
 
 This repository contains the manuscript, companion introduction, Okabe-Ito publication figures, standalone zero-`libm` strict-C99 interval certifier, 40-digit `mpmath` cross-check, and standalone Lean 4.36.0 formalization proving explicit local existence, uniqueness, profile topology, and the strict spectral gap `lambda_2 > 2/5 = 0.4` for the linearized operator around the first excited corotational harmonic-map heat-flow shrinker `f_1 : (0, infinity) -> R` from `R^3` to `S^3`.
 
@@ -45,7 +47,7 @@ make check-sums     # verify SHA-256 checksums in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Certified Local Identification and Spectral Gap Above 0.4 for the First Excited Corotational Harmonic-Map Shrinker into the 3-Sphere*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Certified Local Identification and Spectral Gap Above 0.4 for the First Excited Corotational Harmonic-Map Shrinker into the 3-Sphere*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
